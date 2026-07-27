@@ -1,0 +1,6 @@
+# Example SMILES file (name\tsmiles)
+Caffeine	CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+Aspirin	CC(=O)OC1=CC=CC=C1C(=O)O
+Ibuprofen	CC(C)CC1=CC=C(C=C1)C(C)C(=O)O
+Lidocaine	CCN(CC)CC(=O)NC1=C(C=CC=C1C)C
+Diazepam	CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3
